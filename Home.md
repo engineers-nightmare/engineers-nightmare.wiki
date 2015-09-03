@@ -6,59 +6,80 @@ Scope creep: the video game.
  
 Properties to keep things exciting for engineers
  
-- Massive excess reactivity -- antimatter, nuke, etc.
-    - Always better if it explodes when mishandled (or blows up other things connected)
-    - Instability lends itself well to 'random' failures
-- Hazardous conditions -- radiation, etc
-- Requirement for active containment
-- Ill-behaved if power requirement changes quickly
-    - RL Jet engine has this in the form of rpm/fuel-flow coupling -- changing power demands
-     too aggressively yields either far too much or far too little fuel for the amount of air the
-      compressor is delivering => flame goes out.
-    - In antimatter process, perhaps electromagnetic containment power is normally provided by
-     the engine itself; requirement varies with fuel flow
-     - (antimatter process: rapid changes in output power => rapid changes in field strength => 
-     nasty transients in electrics => damage to other attached systems
-- Ill-behaved starts
-    - (RL Jet: introducing fuel before there's sufficient rpm and so airflow through the engine
-     allows combustion to migrate into places it shouldnt be -- exceeds limits very quickly)
-- Heavy coupling to other systems (e.g. controlling system goes down, engine begins to fail)
-- Requiring maintenance
-    - byproducts of reaction requiring disposal / collection
-        - possibly automatic collection into finite containers that have to be rotated
-    - keeping containment field up
-    - semi-consumable catalysts internally, damaged by operating out of limits (even if not
-         catastrophic failure) ?
- 
- 
+Massive excess reactivity -- antimatter, nuke, etc.:
+  - Always better if it explodes when mishandled (or blows up other things connected)
+
+  - Instability lends itself well to 'random' failures
+
+Hazardous conditions -- radiation, etc
+
+Requirement for active containment
+
+Ill-behaved if power requirement changes quickly:
+  - RL Jet engine has this in the form of rpm/fuel-flow coupling -- changing power demands
+   too aggressively yields either far too much or far too little fuel for the amount of air the
+   compressor is delivering => flame goes out.
+
+  - In antimatter process, perhaps electromagnetic containment power is normally provided by
+   the engine itself; requirement varies with fuel flow
+
+   - (antimatter process: rapid changes in output power => rapid changes in field strength => 
+   nasty transients in electrics => damage to other attached systems
+
+Ill-behaved starts:
+  - (RL Jet: introducing fuel before there's sufficient rpm and so airflow through the engine
+   allows combustion to migrate into places it shouldnt be -- exceeds limits very quickly)
+
+Heavy coupling to other systems (e.g. controlling system goes down, engine begins to fail)
+
+Requiring maintenance:
+  - byproducts of reaction requiring disposal / collection
+      - possibly automatic collection into finite containers that have to be rotated
+
+  - keeping containment field up
+
+  - semi-consumable catalysts internally, damaged by operating out of limits (even if not
+      catastrophic failure)?
+
+
 So, player design considerations:
-    - Isolating other systems as much as reasonable
-    - Redundancy for control/power/etc
-    - Sensors all through the thing so explosion isnt the first sign of misbehavior
-        - How is information reported to the player? warning systems? a HUD?
-            - And of course the warning systems have to be able to fail
-    - How to disassemble for maintenance
-    - Is automation possible?
-        - Range of possibilities from "no" to "set something up with PID controllers" to "magic"
- 
- 
+  - Isolating other systems as much as reasonable
+
+  - Redundancy for control/power/etc
+
+  - Sensors all through the thing so explosion isnt the first sign of misbehavior
+      - How is information reported to the player? warning systems? a HUD?
+          - And of course the warning systems have to be able to fail
+
+  - How to disassemble for maintenance
+
+  - Is automation possible?
+      - Range of possibilities from "no" to "set something up with PID controllers" to "magic"
+
+
 How are other systems tied to this?
-    - Electrical?
-        - incompatibilities in power supply output and engine intake
-            - e.g. requiring smoothing
-        - wiring throughout ship, various degrees of failure (OK, completley severed, damaged and intermittently faulty)
-        - player choice about how to isolate parts of electrical system so spikes dont destroy things
-            - space / cost / isolation tradeoffs
-            - what constitures isolation
-    - Plasmas (enables plasma-to-the-face from random points in the ship)
-        - vents throughout ship carrying various substances used and produced by the engine
-    - How does actual propulsion work?
- 
- 
-Variation in designs
-    - Player can assemble something reasonable out of assorted parts, that fits the theory
-    - granularity of player components
-    - is the player constrained by a set of finite resources for his ship building?
+  - Electrical?
+      - incompatibilities in power supply output and engine intake
+          - e.g. requiring smoothing
+
+      - wiring throughout ship, various degrees of failure (OK, completley severed, damaged and intermittently faulty)
+
+      - player choice about how to isolate parts of electrical system so spikes dont destroy things
+          - space / cost / isolation tradeoffs
+          - what constitures isolation
+
+  - Plasmas (enables plasma-to-the-face from random points in the ship)
+      - vents throughout ship carrying various substances used and produced by the engine
+
+  - How does actual propulsion work?
+
+
+Variation in designs:
+   - Player can assemble something reasonable out of assorted parts, that fits the theory
+
+   - granularity of player components
+
+   - is the player constrained by a set of finite resources for his ship building?
 
 --
 
