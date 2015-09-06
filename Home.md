@@ -37,7 +37,7 @@ How are other systems tied to this?
   - Plasmas (enables plasma-to-the-face from random points in the ship)
       - vents throughout ship carrying various substances used and produced by the engine
 
-  - How does actual propulsion work?
+  - How does actual propulsion work? See [[Propulsion System Design]]
 
 
 Variation in designs:
